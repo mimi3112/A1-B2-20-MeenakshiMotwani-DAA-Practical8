@@ -1,3 +1,5 @@
+//Practical code
+
 public class GraphColoring {
     static int n;             
     static int m;              
@@ -65,4 +67,5 @@ public class GraphColoring {
         mColor(0);
     }
 }
+
 
